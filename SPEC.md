@@ -2,7 +2,7 @@
 
 A one-screen calculator that answers a single question for a globally mobile family: **what's my "enough" number in every place I'd actually consider, India and the US, ranked side by side.** Build target: a static React web app, open-sourced on GitHub, hosted free, and used by anyone.
 
-*Portfolio note: this is a weekend project demonstrating spec-driven, agentic building with Claude Code. The README should tell that story; this file is the build brief.*
+*Portfolio note: this is a weekend project built from a written spec. This file is the build brief.*
 
 ---
 
@@ -106,7 +106,7 @@ Carry the existing v5 aesthetic: editorial/broadsheet, serif display (Fraunces) 
 
 - **Stack:** Vite + React + TypeScript, TailwindCSS, lucide-react. Optional Recharts for a later sensitivity view. No backend, no auth, no browser storage; **all state in URL query params** (serialize/deserialize on load) for shareable links.
 - **Single source of truth:** `src/data/assumptions.ts` holds every city, rate card, US driver, FX, and a `LAST_UPDATED` constant, each with a source comment. No magic numbers in components.
-- **Repo layout:** `README.md` (portfolio story, screenshots, live link, "built with Claude Code"), `SPEC.md` (this), `src/` (App, components, hooks, data), `LICENSE` (MIT), CI workflow for auto-deploy.
+- **Repo layout:** `README.md` (portfolio story, screenshots, live link), `SPEC.md` (this), `src/` (App, components, hooks, data), `LICENSE` (MIT), CI workflow for auto-deploy.
 - **Hosting:** Vercel or GitHub Pages (static). One-click deploy from the repo.
 
 ## 9. Acceptance criteria (definition of done)

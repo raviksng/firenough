@@ -162,14 +162,6 @@ builds on every push and PR (deployment is Vercel's job — the standard "CI on 
 on the host" split). Two small Vercel Edge functions power per-scenario share cards
 ([`api/og.tsx`](api/og.tsx), [`api/share.tsx`](api/share.tsx)).
 
-## Built with Claude Code
-
-This is a portfolio piece demonstrating **spec-driven, agentic building**: a single
-[`SPEC.md`](SPEC.md) brief handed to [Claude Code](https://claude.com/claude-code),
-which scaffolded the app, implemented the model with a test suite, verified it in a
-live browser across both themes and mobile widths, and ran a multi-agent review pass
-over the financial math before shipping.
-
 ## License
 
 **[Apache License 2.0](LICENSE)** — free to use, modify, and distribute (including
