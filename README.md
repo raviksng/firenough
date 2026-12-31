@@ -169,4 +169,4 @@ commercially). Per the license, any redistribution or derivative must keep the
 [`NOTICE`](NOTICE) file. A credit — *"Built on Enough by @raviksng"* — is
 appreciated wherever you build on it.
 
-© 2026 Ravi Kumar ([@raviksng](https://github.com/raviksng)).
+© 2026 Ravi Kumar Singh ([@raviksng](https://github.com/raviksng)).

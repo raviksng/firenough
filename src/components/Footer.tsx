@@ -32,7 +32,7 @@ export function Footer() {
           href="https://github.com/raviksng/firenough"
           className="focusable rounded underline decoration-dotted underline-offset-2 hover:text-paper-accent dark:hover:text-night-accent"
         >
-          Ravi Kumar
+          Ravi Kumar Singh
         </a>
         . Inputs live in the URL — copy the link to share your exact scenario.
       </p>
